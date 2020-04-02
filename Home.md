@@ -1,10 +1,10 @@
-Following steps explain how to install the telepresense.
+Following steps explain how to install the telepresense with Verloop's patch.
 
 1. First install the publicly available telepesense build, we do this so that it will also install the system required dependencies as well - https://www.telepresence.io/reference/install
 
 2. Create a Python 3 virtual environment
 
-3. Clone this repo and switch to `verloop_master`. I keep this repo at `~/telepresence_verloop`
+3. Clone this repo and switch to `verloop_master` branch. I keep this repo at `~/telepresence_verloop`
 
 4. Install telepresence by providing an prefix, which says where to install, e.g:
         
