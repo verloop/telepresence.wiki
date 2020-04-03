@@ -31,11 +31,18 @@ Telepresence will not work unless your Windows is compatible with [WSL 2](https:
 
 # Troubleshooting
 
-1. Output of `kubectl version`,
+1. Output of `kubectl version` and `gcloud version`,
 ```
 $kubectl version
 Client Version: version.Info{Major:"1", Minor:"15", GitVersion:"v1.15.9", GitCommit:"2e808b7cb054ee242b68e62455323aa783991f03", GitTreeState:"clean", BuildDate:"2020-01-18T23:33:14Z", GoVersion:"go1.12.12", Compiler:"gc", Platform:"darwin/amd64"}
 Server Version: version.Info{Major:"1", Minor:"15+", GitVersion:"v1.15.9-gke.24", GitCommit:"39e41a8d6b7221b901a95d3af358dea6994b4a40", GitTreeState:"clean", BuildDate:"2020-02-29T01:24:35Z", GoVersion:"go1.12.12b4", Compiler:"gc", Platform:"linux/amd64"}
+
+$gcloud version
+Google Cloud SDK 285.0.1
+bq 2.0.55
+core 2020.03.17
+gsutil 4.48
+kubectl 2020.02.07
 ```
 2. We've seen some issues with the client version 18+, in that case downgrade `kubectl` with following steps,
     1. Download the intended version of `kubectl` and make it executable
