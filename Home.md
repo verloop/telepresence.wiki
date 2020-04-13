@@ -59,3 +59,19 @@ kubectl 2020.02.07
     ```
     sudo mv ./kubectl /usr/bin/kubectl 
     ```
+3. Some linux distributions which have nss-mdns version lesser than 0.11 will not be able to resolve kubernetes fully qualified name like `<servicename>.<namespace>.svc.cluster.local`.
+
+    1. Run the below command
+    ```
+    cat /etc/nsswitch.conf  | grep hosts
+    ```
+
+    2. Check your nss configuration. If it returns this output : `hosts:          files mdns4_minimal 
+    [NOTFOUND=return] dns myhostname`, then your mdns is not able to resolve `.local `domains and returning 
+    `NOTFOUND` error. Remove the `[NOTFOUND=return]` from the file `nssswitch.conf` and DNS resolution for your 
+    service should work fine. 
+    If you want to look deeper into to the issue 
+    [.local name resolution doesn't work with many mDNS configurations on GNU/Linux](https://github.com/datawire/teleproxy/issues/60)
+    
+
+ 
