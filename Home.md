@@ -2,7 +2,7 @@
 
 Following steps explain how to install the telepresense with Verloop's patch.
 
-1. First install the publicly available telepesense build (now referred as legacy), we do this so that it will also install the system required dependencies as well - https://www.telepresence.io/reference/install
+1. First install the publicly available telepresense build (now referred as legacy), we do this so that it will also install the system required dependencies as well - https://www.telepresence.io/reference/install
 
         brew install --cask osxfuse
         brew install datawire/blackbird/telepresence-legacy
