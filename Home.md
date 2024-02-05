@@ -6,6 +6,7 @@ Following steps explain how to install the telepresense with Verloop's patch.
 
         brew install --cask osxfuse
         brew install datawire/blackbird/telepresence-legacy
+Note: **`osxfuse` has been succeeded by `macfuse` as of version 4.0.0. ([Cask Source](https://formulae.brew.sh/cask/osxfuse))**
 
 2. Create a Python 3 virtual environment
 3. Clone this repo and switch to `verloop_master` branch. I keep this repo at `~/telepresence_verloop`
